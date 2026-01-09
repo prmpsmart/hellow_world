@@ -1,0 +1,13 @@
+name: hellow_world
+version: 0.1.0
+
+authors:
+  - Miracle Apata <prmpsmart@gmail.com>
+
+targets:
+  hellow_world:
+    main: src/main.cr
+
+crystal: ">= 1.18.2"
+
+license: MIT
